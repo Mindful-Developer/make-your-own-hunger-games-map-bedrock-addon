@@ -22,7 +22,7 @@ function pickMap() {
     const numOfMaps = maps.length
     const randomNum = Math.floor(Math.random() * numOfMaps + 1)
     const pickedMap = maps[randomNum - 1]
-    return pickedMap
+    return pickedMap  // comment
 }
 
 world.beforeEvents.itemUse.subscribe((event) => { //handles players queing for game calls pickMap() and startLobbyCount()
