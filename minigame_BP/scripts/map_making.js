@@ -13,7 +13,7 @@ export class Map {
        IDs.forEach(id => {
         const dynamicProperty = world.getDynamicProperty(id);
         const map = new Map(id, dynamicProperty);
-        Map.allMaps.push(map);
+        Map.allMaps.push(map);  // another
        })
     };
     load() {
